@@ -6,7 +6,12 @@
     "dev": "nuxt dev",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
-    "postinstall": "nuxt prepare"
+    "postinstall": "nuxt prepare",
+    "lint": "eslint --quiet --fix",
+    "prepare": "husky install"
+  },
+  "lint-staged": {
+    "extends": ".lintstagedrc"
   },
   "devDependencies": {
     "@nuxt/devtools": "latest",
