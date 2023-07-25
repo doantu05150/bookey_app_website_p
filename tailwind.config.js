@@ -9,7 +9,25 @@ module.exports = {
     './app.vue',
   ],
   theme: {
-    extend: {},
+    extend: {
+      container: {
+        center: true,
+        padding: '1rem',
+      },
+      colors: {
+        card: {
+          gray: '#f6f6f6',
+        },
+        txt: {
+          black: {
+            1: '#000000',
+            2: '#040404',
+            3: '#202020',
+            5: '#6e6e6e',
+          },
+        },
+      },
+    },
   },
   plugins: [],
 }

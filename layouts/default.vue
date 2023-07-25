@@ -1,6 +1,8 @@
 <template>
-  <div>
-    abaafa
+  <div class="bg-white text-txt-black-2">
+    <div class="my-4">
+      <partials-header />
+    </div>
     <slot />
   </div>
 </template>

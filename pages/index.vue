@@ -1,3 +1,3 @@
 <template>
-  <div>aaa</div>
+  <div class="container">aaa</div>
 </template>
