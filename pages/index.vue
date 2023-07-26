@@ -1,3 +1,5 @@
 <template>
-  <div class="container">aaa</div>
+  <div class="container">
+    <HomeIntro />
+  </div>
 </template>
