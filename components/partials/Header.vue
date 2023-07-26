@@ -26,21 +26,17 @@ const navs = ref([
         <div
           class="h-8 px-3 bg-white rounded-full flex items-center justify-center font-medium divide-x divide-txt-black-5"
         >
-          <button class="flex items-center mr-2">
+          <button class="flex items-center uppercase mr-2">
             <img
               src="/icons/vi-flag.png"
               alt="vi"
               class="w-5 h-5 object-cover mr-1"
             />
-            VI
+            <span>VI</span>
           </button>
-          <button class="flex items-center pl-2">
-            <img
-              src="/icons/vi-flag.png"
-              alt="vi"
-              class="w-5 h-5 object-cover mr-1"
-            />
-            VI
+          <button class="flex items-center pl-2 uppercase">
+            <Icon name="uil:user" />
+            <span class="ml-1">Sign up</span>
           </button>
         </div>
       </div>
