@@ -1,6 +1,8 @@
 <template>
-  <section class="grid grid-cols-1 md:grid-cols-2 gap-4">
-    <div class="relative bg-card-gray rounded-3xl pb-[50%]">
+  <section class="flex flex-col-reverse lg:flex-row gap-4">
+    <div
+      class="relative bg-card-gray rounded-3xl min-h-[380px] w-full lg:w-1/2 overflow-hidden"
+    >
       <div class="p-4 md:p-6 xl:p-8 absolute inset-0 w-full h-full">
         <div class="flex flex-col justify-between h-full">
           <p class="text-3xl md:text-4xl xl:text-5xl">
@@ -35,8 +37,10 @@
         </div>
       </div>
     </div>
-    <div class="bg-card-gray rounded-3xl pb-[50%]">
-      <div class="p-4 md:p-6 xl:p-8">azzz</div>
+    <div
+      class="relative bg-card-gray rounded-3xl min-h-[380px] w-full lg:w-1/2 overflow-hidden"
+    >
+      <HomeSlider />
     </div>
   </section>
 </template>
