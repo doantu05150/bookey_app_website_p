@@ -1,7 +1,7 @@
 <template>
   <section class="flex flex-col-reverse lg:flex-row gap-4">
     <div
-      class="relative bg-card-gray rounded-3xl min-h-[380px] w-full lg:w-1/2 overflow-hidden"
+      class="relative shadow-main bg-card-gray rounded-3xl min-h-[380px] w-full lg:w-1/2 overflow-hidden"
     >
       <div class="p-4 md:p-6 xl:p-8 absolute inset-0 w-full h-full">
         <div class="flex flex-col justify-between h-full">
@@ -38,7 +38,7 @@
       </div>
     </div>
     <div
-      class="relative bg-card-gray rounded-3xl min-h-[380px] w-full lg:w-1/2 overflow-hidden"
+      class="relative shadow-main bg-card-gray rounded-3xl min-h-[380px] w-full lg:w-1/2 overflow-hidden"
     >
       <HomeSlider />
     </div>

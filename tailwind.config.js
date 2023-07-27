@@ -30,6 +30,9 @@ module.exports = {
           },
         },
       },
+      boxShadow: {
+        main: '0px 0px 8px rgba(0, 0, 0, 0.05)',
+      },
     },
   },
   plugins: [],
