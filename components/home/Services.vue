@@ -2,7 +2,7 @@
 const services = ref([
   // { name: 'Spa', key: 'spa', image: 'spa.png' },
   { name: 'Spa, Beauty Salon', key: 'beauty_salon', image: 'beauty_salon.png' },
-  { name: 'Barber Shop', key: 'barber_shop', image: 'barber_shop.png' },
+  { name: 'Barbershop', key: 'barbershop', image: 'barbershop.png' },
   { name: 'Hair Salon', key: 'hair_salon', image: 'hair_salon.png' },
   { name: 'Nail Salon', key: 'nail_salon', image: 'nail_salon.png' },
   {
@@ -17,13 +17,16 @@ const services = ref([
 <template>
   <section>
     <h1 class="bheading text-center my-6">Serve your business</h1>
+    <p class="text-center">
+      We are a professional team specializing in providing services, website
+      management and scheduling services for spa, beauty, dental, barbershop...
+    </p>
     <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
       <div
         v-for="service in services"
         :key="service.key"
         class="rounded-xl p-4 relative pb-[100%] bg-main-orange overflow-hidden aaa"
       >
-        <!-- <div class="absolute inset-0 w-full h-full">{{ service.name }}</div> -->
         <img
           :src="`/images/services/${service.image}`"
           alt="img"
