@@ -1,11 +1,9 @@
 <template>
-  <section class="flex flex-col-reverse lg:flex-row gap-4">
-    <div
-      class="relative shadow-main bg-card-gray rounded-3xl min-h-[380px] w-full lg:w-1/2 overflow-hidden"
-    >
+  <section class="flex flex-col-reverse lg:flex-row gap-4 lg:gap-6">
+    <div class="card-wrapper min-h-[380px] w-full lg:w-1/2">
       <div class="p-4 md:p-6 xl:p-8 absolute inset-0 w-full h-full">
         <div class="flex flex-col justify-between h-full">
-          <p class="text-3xl md:text-4xl xl:text-5xl">
+          <p class="bheading">
             Make your business
             <span class="font-bold italic xl:text-6xl"> more efficient </span>
             and
@@ -15,7 +13,7 @@
             <div class="grid grid-cols-2 gap-4 self-end">
               <div class="flex items-center space-x-4">
                 <span
-                  class="text-4xl xl:text-6xl text-txt-blue-1 font-semibold"
+                  class="text-4xl xl:text-6xl text-main-blue-1 font-semibold"
                 >
                   33
                 </span>
@@ -26,7 +24,7 @@
               </div>
               <div class="flex items-center space-x-4">
                 <span
-                  class="text-4xl xl:text-6xl text-txt-blue-1 font-semibold"
+                  class="text-4xl xl:text-6xl text-main-blue-1 font-semibold"
                 >
                   300%
                 </span>
@@ -37,9 +35,7 @@
         </div>
       </div>
     </div>
-    <div
-      class="relative shadow-main bg-card-gray rounded-3xl min-h-[380px] w-full lg:w-1/2 overflow-hidden"
-    >
+    <div class="card-wrapper shadow-main min-h-[380px] w-full lg:w-1/2">
       <HomeSlider />
     </div>
   </section>

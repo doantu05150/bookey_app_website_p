@@ -19,12 +19,12 @@ const navs = ref([
           v-for="(nav, i) in navs"
           :key="i"
           :to="nav.link"
-          class="uppercase text-sm font-medium text-txt-black-2 hover:text-txt-black-3"
+          class="uppercase text-sm font-medium text-main-black-2 hover:text-main-black-3"
         >
           {{ nav.name }}
         </router-link>
         <div
-          class="h-8 px-3 bg-white rounded-full flex items-center justify-center font-medium divide-x divide-txt-black-5"
+          class="h-8 px-3 bg-white rounded-full flex items-center justify-center font-medium divide-x divide-main-black-5"
         >
           <button class="flex items-center uppercase mr-2">
             <img

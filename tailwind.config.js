@@ -18,16 +18,28 @@ module.exports = {
         card: {
           gray: '#f6f6f6',
         },
-        txt: {
+        main: {
           black: {
             1: '#000000',
             2: '#040404',
             3: '#202020',
             5: '#6e6e6e',
+            6: '#131313',
           },
           blue: {
             1: '#1a85fa',
+            2: '#0A84FF',
           },
+          indigo: '#5E5CE6',
+          purple: '#BF5AF2',
+          pink: '#F14DD7',
+          red: '#FF5047',
+          orange: '#FF9F0A',
+          yellow: '#FFD60A',
+          green: '#32D74B',
+          teal: '#64D2FF',
+          cyan: '#50EFEA',
+          white: '#FFFFFF',
         },
       },
       boxShadow: {
