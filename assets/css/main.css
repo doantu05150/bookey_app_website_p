@@ -6,6 +6,14 @@
 .bheading {
   @apply text-3xl md:text-4xl xl:text-5xl font-bold
 }
+
+.center-x {
+  @apply flex items-center
+}
+
+.center {
+  @apply flex items-center justify-center
+}
 @tailwind components;
 .card-wrapper {
   @apply relative bg-card-gray rounded-3xl overflow-hidden

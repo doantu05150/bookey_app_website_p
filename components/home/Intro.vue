@@ -1,6 +1,6 @@
 <template>
   <section class="flex flex-col-reverse lg:flex-row gap-4 lg:gap-6">
-    <div class="card-wrapper min-h-[380px] w-full lg:w-1/2">
+    <!-- <div class="card-wrapper min-h-[380px] w-full lg:w-1/2">
       <div class="p-4 md:p-6 xl:p-8 absolute inset-0 w-full h-full">
         <div class="flex flex-col justify-between h-full">
           <p class="bheading">
@@ -34,8 +34,8 @@
           </div>
         </div>
       </div>
-    </div>
-    <div class="card-wrapper shadow-main min-h-[380px] w-full lg:w-1/2">
+    </div> -->
+    <div class="card-wrapper shadow-main min-h-[380px] max-h-[60vh] w-full">
       <HomeSlider />
     </div>
   </section>

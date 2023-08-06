@@ -16,8 +16,8 @@ const services = ref([
 
 <template>
   <section>
-    <h1 class="bheading text-center my-6">Serve your business</h1>
-    <p class="text-center">
+    <h1 class="bheading text-center">Serve your business</h1>
+    <p class="text-center mt-4 mb-8 md:mb-10 text-main-black-5">
       We are a professional team specializing in providing services, website
       management and scheduling services for spa, beauty, dental, barbershop...
     </p>

@@ -1,6 +1,13 @@
 <template>
   <ClientOnly>
-    <Swiper class="h-full">
+    <Swiper
+      :modules="[SwiperAutoplay]"
+      :loop="true"
+      :autoplay="{
+        delay: 5000,
+      }"
+      class="h-full"
+    >
       <SwiperSlide v-for="i in 3" :key="i" class="h-full">
         <div class="h-full w-full">
           <img
