@@ -15,9 +15,6 @@ module.exports = {
         padding: '1rem',
       },
       colors: {
-        card: {
-          gray: '#f6f6f6',
-        },
         main: {
           black: {
             1: '#000000',
@@ -40,6 +37,33 @@ module.exports = {
           teal: '#64D2FF',
           cyan: '#50EFEA',
           white: '#FFFFFF',
+        },
+        card: {
+          1: '#F9F9F9',
+          2: '#FFFFFF',
+          3: '#F2F2F2',
+          4: '#E8E8E8',
+          5: '#131313',
+        },
+        line: {
+          1: '#F6F6F6',
+          2: '#EEEEEE',
+          3: '#E8E8E8',
+          4: '#E2E2E2',
+          5: '#DADADA',
+          6: '#131313',
+        },
+        basic: {
+          1: '#FFFFFF',
+          2: '#E3E3E3',
+          3: '#CACACA',
+          4: '#B1B1B1',
+          5: '#979797',
+          6: '#7E7E7E',
+          7: '#656565',
+          8: '#4C4C4C',
+          9: '#323232',
+          10: '#131313',
         },
       },
       boxShadow: {

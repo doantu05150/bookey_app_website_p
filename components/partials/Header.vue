@@ -1,19 +1,21 @@
 <script setup lang="ts">
 const navs = ref([
   { name: 'Product', link: '/' },
-  { name: 'Pricing', link: '/' },
+  { name: 'Pricing', link: '/pricing' },
   { name: 'About us', link: '/' },
 ])
 </script>
 
 <template>
   <header class="container">
-    <div class="h-[72px] bg-card-gray rounded-xl flex items-center w-full px-4">
-      <img
-        src="/logo/logo-full.png"
-        alt="logo"
-        class="h-9 w-auto object-cover"
-      />
+    <div class="h-[72px] flex items-center w-full px-4 bg-card-3 rounded-xl">
+      <nuxt-link to="/">
+        <img
+          src="/logo/logo-full.png"
+          alt="logo"
+          class="h-9 w-auto object-cover"
+        />
+      </nuxt-link>
       <div class="inline-flex items-center justify-end flex-1 gap-6 2xl:gap-8">
         <router-link
           v-for="(nav, i) in navs"

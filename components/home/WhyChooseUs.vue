@@ -22,7 +22,7 @@ const reasons = ref([
 </script>
 
 <template>
-  <section class="bg-main-teal/30">
+  <section class="from-main-teal/30 bg-gradient-to-t to-transparent">
     <div class="container">
       <div class="py-6 md:py-8">
         <h1 class="bheading">Why choose us</h1>
@@ -34,7 +34,7 @@ const reasons = ref([
           >
             <div class="center-x">
               <Icon :name="reason.icon" size="24" />
-              <span class="ml-3 text-xl">{{ reason.name }}</span>
+              <span class="ml-3 text-xl font-semibold">{{ reason.name }}</span>
             </div>
             <p class="mt-3 ml-3 border-l border-main-black-5 pl-6 flex-1">
               {{ reason.description }}
