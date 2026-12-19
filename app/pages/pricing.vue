@@ -1,4 +1,13 @@
 <script setup lang="ts">
+const { t } = useI18n()
+
+useSeoMeta({
+  title: () => t('seo.pricing.title'),
+  description: () => t('seo.pricing.description'),
+  ogTitle: () => `${t('seo.pricing.title')} · Bookeyapp`,
+  ogDescription: () => t('seo.pricing.description'),
+})
+
 const current = ref('monthly')
 
 const combos = ref([
