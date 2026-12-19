@@ -33,6 +33,19 @@ const testimonials = ref([
     color: 'bg-main-teal',
   },
 ])
+
+const containerRef = ref(null)
+
+useSwiper(containerRef, {
+  loop: true,
+  spaceBetween: 16,
+  autoplay: { delay: 4000 },
+  breakpoints: {
+    0: { slidesPerView: 1 },
+    768: { slidesPerView: 2 },
+    1280: { slidesPerView: 3 },
+  },
+})
 </script>
 
 <template>
@@ -45,18 +58,8 @@ const testimonials = ref([
       their calendar full and their customers coming back.
     </p>
     <ClientOnly>
-      <Swiper
-        :modules="[SwiperAutoplay]"
-        :loop="true"
-        :space-between="16"
-        :autoplay="{ delay: 4000 }"
-        :breakpoints="{
-          0: { slidesPerView: 1 },
-          768: { slidesPerView: 2 },
-          1280: { slidesPerView: 3 },
-        }"
-      >
-        <SwiperSlide
+      <swiper-container ref="containerRef" :init="false">
+        <swiper-slide
           v-for="item in testimonials"
           :key="item.name"
           class="h-auto"
@@ -85,18 +88,19 @@ const testimonials = ref([
               </div>
             </div>
           </div>
-        </SwiperSlide>
-      </Swiper>
+        </swiper-slide>
+      </swiper-container>
     </ClientOnly>
   </section>
 </template>
 
 <style scoped>
-:deep(.swiper-wrapper) {
+/* the wrapper lives in the swiper-container shadow DOM */
+swiper-container::part(wrapper) {
   align-items: stretch;
 }
 
-:deep(.swiper-slide) {
+swiper-slide {
   height: auto;
 }
 </style>

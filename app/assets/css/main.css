@@ -1,0 +1,91 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-main-black-1: #000000;
+  --color-main-black-2: #040404;
+  --color-main-black-3: #202020;
+  --color-main-black-5: #6e6e6e;
+  --color-main-black-6: #131313;
+  --color-main-blue-1: #1a85fa;
+  --color-main-blue-2: #0a84ff;
+  --color-main-indigo: #5e5ce6;
+  --color-main-purple: #bf5af2;
+  --color-main-pink: #f14dd7;
+  --color-main-red: #ff5047;
+  --color-main-orange: #ff9f0a;
+  --color-main-yellow: #ffd60a;
+  --color-main-green: #32d74b;
+  --color-main-teal: #64d2ff;
+  --color-main-cyan: #50efea;
+  --color-main-white: #ffffff;
+
+  --color-card-1: #f9f9f9;
+  --color-card-2: #ffffff;
+  --color-card-3: #f2f2f2;
+  --color-card-4: #e8e8e8;
+  --color-card-5: #131313;
+
+  --color-line-1: #f6f6f6;
+  --color-line-2: #eeeeee;
+  --color-line-3: #e8e8e8;
+  --color-line-4: #e2e2e2;
+  --color-line-5: #dadada;
+  --color-line-6: #131313;
+
+  --color-basic-1: #ffffff;
+  --color-basic-2: #e3e3e3;
+  --color-basic-3: #cacaca;
+  --color-basic-4: #b1b1b1;
+  --color-basic-5: #979797;
+  --color-basic-6: #7e7e7e;
+  --color-basic-7: #656565;
+  --color-basic-8: #4c4c4c;
+  --color-basic-9: #323232;
+  --color-basic-10: #131313;
+
+  --shadow-main: 0px 0px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Tailwind v4 dropped the `center`/`padding` options of the container */
+@utility container {
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+@layer base {
+  html {
+    @apply text-main-black-2;
+  }
+
+  /* v4 buttons default to cursor: default, v3 used pointer */
+  button:not(:disabled),
+  [role='button']:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+@utility btitle {
+  @apply text-2xl font-bold md:text-3xl;
+}
+
+@utility bheading {
+  @apply text-3xl font-bold md:text-4xl xl:text-5xl;
+}
+
+@utility center-x {
+  @apply flex items-center;
+}
+
+@utility center {
+  @apply flex items-center justify-center;
+}
+
+@layer components {
+  .card-wrapper {
+    @apply relative overflow-hidden rounded-3xl bg-card-3;
+  }
+
+  .bbutton {
+    @apply relative m-0 box-border inline-flex shrink-0 cursor-pointer appearance-none items-center justify-center overflow-hidden align-middle leading-[1] font-medium whitespace-nowrap ease-linear outline-hidden select-none hover:opacity-90;
+  }
+}

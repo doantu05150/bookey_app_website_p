@@ -63,7 +63,7 @@ const combos = ref([
     </div>
     <div class="flex">
       <div
-        class="relative center-x ring ring-main-black-3 rounded-lg mx-auto overflow-hidden"
+        class="relative center-x ring-3 ring-main-black-3 rounded-lg mx-auto overflow-hidden"
       >
         <button
           class="bbutton h-10 px-6 md:px-8 xl:px-10 flex-1"
@@ -108,7 +108,7 @@ const combos = ref([
                 / {{ cb.price_range }}
               </span>
             </div>
-            <div class="flex flex-col divide-y divide-main-basic-6">
+            <div class="flex flex-col divide-y divide-line-4">
               <div
                 v-for="(feature, j) in cb.features"
                 :key="`${i}${j}`"
@@ -118,7 +118,7 @@ const combos = ref([
                   <Icon
                     name="material-symbols:check-small-rounded"
                     size="24"
-                    color="white"
+                    class="text-white"
                   />
                 </div>
                 <p>{{ feature }}</p>

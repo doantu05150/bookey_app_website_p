@@ -1,15 +1,26 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
+import tailwindcss from '@tailwindcss/vite'
+
 export default defineNuxtConfig({
+  compatibilityDate: '2026-12-19',
   devtools: { enabled: true },
+  modules: ['@nuxt/eslint', '@nuxt/icon', '@nuxtjs/i18n', 'nuxt-swiper'],
   css: ['~/assets/css/main.css'],
-  modules: ['nuxt-icon', 'nuxt-swiper', '@nuxtjs/i18n'],
-  postcss: {
-    plugins: {
-      tailwindcss: {},
-      autoprefixer: {},
+  vite: {
+    plugins: [tailwindcss()],
+  },
+  icon: {
+    // Keep icon CSS in Tailwind v4's base layer so utilities (text-*, size) win
+    cssLayer: 'base',
+    serverBundle: {
+      collections: ['material-symbols', 'uil', 'ic', 'tabler'],
     },
   },
-  swiper: {
-    styleLang: 'css',
+  i18n: {
+    defaultLocale: 'en',
+    locales: [
+      { code: 'en', language: 'en-US', name: 'English' },
+      { code: 'vi', language: 'vi-VN', name: 'Tiếng Việt' },
+    ],
   },
 })

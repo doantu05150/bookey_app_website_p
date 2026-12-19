@@ -3,12 +3,13 @@ const props = defineProps({
   color: {
     type: String,
     default: 'black',
-    validator: (value) => ['black', 'blue'].includes(value),
+    validator: (value: string) => ['black', 'blue'].includes(value),
   },
   size: {
     type: String,
     default: 'md',
-    validator: (value) => ['xs', 'sm', 'md', 'lg', 'xl'].includes(value),
+    validator: (value: string) =>
+      ['xs', 'sm', 'md', 'lg', 'xl'].includes(value),
   },
 })
 
@@ -23,6 +24,8 @@ const buttonSize = computed(() => `bbutton-${props.size}`)
 </template>
 
 <style scoped>
+@reference '../../assets/css/main.css';
+
 .bbutton-black {
   @apply bg-main-black-2 text-white;
 }

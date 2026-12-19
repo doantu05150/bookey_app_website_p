@@ -43,6 +43,8 @@ const services = ref([
 </template>
 
 <style scoped>
+@reference '../../assets/css/main.css';
+
 .aaa::before {
   content: '';
   background: linear-gradient(to top, #000, transparent);
