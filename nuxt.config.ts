@@ -17,6 +17,9 @@ export default defineNuxtConfig({
     },
   },
   i18n: {
+    // Fully-qualified URLs for hreflang/canonical tags. Set the production
+    // domain here, or at runtime with NUXT_PUBLIC_I18N_BASE_URL.
+    baseUrl: '',
     defaultLocale: 'en',
     locales: [
       { code: 'en', language: 'en-US', name: 'English' },
