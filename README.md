@@ -1,63 +1,32 @@
-# Nuxt 3 Minimal Starter
+# Bookey – Landing page
 
-Look at the [Nuxt 3 documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+Trang giới thiệu Bookey: trang chủ, bảng giá, điều khoản sử dụng (`/terms`) và chính sách bảo mật (`/privacy`). Nuxt 4 có SSR, `@nuxtjs/i18n`: tiếng Anh ở `/`, tiếng Việt ở `/vi`. Chạy bằng yarn.
 
-## Setup
-
-Make sure to install the dependencies:
+## Chạy
 
 ```bash
-# npm
-npm install
-
-# pnpm
-pnpm install
-
-# yarn
 yarn install
+yarn dev --port 3002
 ```
 
-## Development Server
+| Biến | Mặc định | Dùng cho |
+|---|---|---|
+| `NUXT_PUBLIC_ADMIN_URL` | `http://localhost:3001` | Nút "Sign up" và "Try it free" mở `<url>/sign-up` |
+| `NUXT_PUBLIC_CONTACT_EMAIL` | `hello@bookeyapp.com` | Email ở chân trang, điều khoản và chính sách bảo mật |
+| `NUXT_PUBLIC_I18N_BASE_URL` | (trống) | Địa chỉ đầy đủ cho thẻ canonical và hreflang |
 
-Start the development server on `http://localhost:3000`:
-
-```bash
-# npm
-npm run dev
-
-# pnpm
-pnpm run dev
-
-# yarn
-yarn dev
-```
-
-## Production
-
-Build the application for production:
+## Kiểm tra
 
 ```bash
-# npm
-npm run build
-
-# pnpm
-pnpm run build
-
-# yarn
+yarn lint
+yarn typecheck
 yarn build
 ```
 
-Locally preview production build:
+## Điều khoản và chính sách bảo mật
 
-```bash
-# npm
-npm run preview
+Nội dung cả hai ngôn ngữ nằm trong `app/utils/legal.ts`. Văn bản mô tả đúng những gì hệ thống đang làm: dữ liệu nào được lưu, máy chủ đặt ở Singapore, dùng Sentry để theo dõi lỗi, backup giữ 14 ngày. Khi thêm dữ liệu mới hoặc thêm nhà cung cấp mới (email, SMS, Zalo), cập nhật văn bản và ngày cập nhật. Web đặt lịch và admin trỏ link tới hai trang này.
 
-# pnpm
-pnpm run preview
+## Chạy ở production
 
-# yarn
-yarn preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+`Dockerfile` build ra server Nitro (`node .output/server/index.mjs`) chạy bằng user không phải root, và có `GET /healthz` để kiểm tra. Cách deploy xem `deploy/README.md` ở repo chính.
