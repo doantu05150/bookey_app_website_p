@@ -6,6 +6,12 @@ export default defineNuxtConfig({
   devtools: { enabled: true },
   modules: ['@nuxt/eslint', '@nuxt/icon', '@nuxtjs/i18n', 'nuxt-swiper'],
   css: ['~/assets/css/main.css'],
+  runtimeConfig: {
+    public: {
+      // Where "Sign up" and "Try it free" go. NUXT_PUBLIC_ADMIN_URL in production.
+      adminUrl: 'http://localhost:3001',
+    },
+  },
   vite: {
     plugins: [tailwindcss()],
   },

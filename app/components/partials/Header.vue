@@ -4,6 +4,7 @@ const navs = ref([
   { name: 'Pricing', link: '/pricing' },
   { name: 'About us', link: '/' },
 ])
+const { adminUrl } = useRuntimeConfig().public
 </script>
 
 <template>
@@ -36,10 +37,13 @@ const navs = ref([
             />
             <span>VI</span>
           </button>
-          <button class="flex items-center pl-2 uppercase">
+          <a
+            :href="`${adminUrl}/sign-up`"
+            class="flex items-center pl-2 uppercase"
+          >
             <Icon name="uil:user" />
             <span class="ml-1">Sign up</span>
-          </button>
+          </a>
         </div>
       </div>
     </div>

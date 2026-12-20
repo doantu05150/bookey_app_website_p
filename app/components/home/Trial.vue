@@ -1,3 +1,7 @@
+<script setup lang="ts">
+const { adminUrl } = useRuntimeConfig().public
+</script>
+
 <template>
   <section class="grid grid-cols-12 gap-4 lg:gap-6">
     <div class="card-wrapper p-4 md:p-6 xl:p-8 col-span-12">
@@ -5,7 +9,7 @@
         Let's start your <span class="text-main-blue-1">business</span> right
         now
       </h2>
-      <ElButton> Try it free </ElButton>
+      <ElButton :href="`${adminUrl}/sign-up`"> Try it free </ElButton>
     </div>
     <!-- <div class="col-span-12 lg:col-span-5">
       <div
