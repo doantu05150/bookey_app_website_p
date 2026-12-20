@@ -2,7 +2,7 @@
 const navs = ref([
   { name: 'Product', link: '/' },
   { name: 'Pricing', link: '/pricing' },
-  { name: 'About us', link: '/' },
+  { name: 'About us', link: '/#about' },
 ])
 const { adminUrl } = useRuntimeConfig().public
 </script>

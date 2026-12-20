@@ -22,7 +22,10 @@ const reasons = ref([
 </script>
 
 <template>
-  <section class="bg-linear-to-t from-main-teal/30 to-transparent">
+  <section
+    id="about"
+    class="bg-linear-to-t from-main-teal/30 to-transparent scroll-mt-6"
+  >
     <div class="container">
       <div class="py-6 md:py-8">
         <h1 class="bheading">Why choose us</h1>

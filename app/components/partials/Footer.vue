@@ -23,7 +23,7 @@ const columns = ref([
   {
     title: 'Company',
     links: [
-      { name: 'About us', link: '/' },
+      { name: 'About us', link: '/#about' },
       { name: 'Contact', link: '/' },
       { name: 'Privacy policy', link: '/' },
       { name: 'Terms of service', link: '/' },
