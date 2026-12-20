@@ -1,5 +1,7 @@
 <script setup lang="ts">
 const year = new Date().getFullYear()
+const localePath = useLocalePath()
+const { contactEmail } = useRuntimeConfig().public
 
 const columns = ref([
   {
@@ -25,8 +27,8 @@ const columns = ref([
     links: [
       { name: 'About us', link: '/#about' },
       { name: 'Contact', link: '/' },
-      { name: 'Privacy policy', link: '/' },
-      { name: 'Terms of service', link: '/' },
+      { name: 'Privacy policy', link: '/privacy' },
+      { name: 'Terms of service', link: '/terms' },
     ],
   },
 ])
@@ -41,7 +43,7 @@ const socials = ref([
 const contacts = ref([
   {
     icon: 'material-symbols:mail-outline-rounded',
-    text: 'hello@bookeyapp.com',
+    text: contactEmail,
   },
   { icon: 'material-symbols:call-outline', text: '+84 90 000 0000' },
   {
@@ -89,7 +91,7 @@ const contacts = ref([
             <nuxt-link
               v-for="link in column.links"
               :key="link.name"
-              :to="link.link"
+              :to="localePath(link.link)"
               class="mt-3 hover:text-white duration-150"
             >
               {{ link.name }}

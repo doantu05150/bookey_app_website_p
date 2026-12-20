@@ -10,6 +10,8 @@ export default defineNuxtConfig({
     public: {
       // Where "Sign up" and "Try it free" go. NUXT_PUBLIC_ADMIN_URL in production.
       adminUrl: 'http://localhost:3001',
+      // Shown in the privacy policy and terms. NUXT_PUBLIC_CONTACT_EMAIL.
+      contactEmail: 'hello@bookeyapp.com',
     },
   },
   vite: {

@@ -5,6 +5,7 @@ const navs = ref([
   { name: 'About us', link: '/#about' },
 ])
 const { adminUrl } = useRuntimeConfig().public
+const localePath = useLocalePath()
 </script>
 
 <template>
@@ -21,7 +22,7 @@ const { adminUrl } = useRuntimeConfig().public
         <router-link
           v-for="(nav, i) in navs"
           :key="i"
-          :to="nav.link"
+          :to="localePath(nav.link)"
           class="uppercase text-sm font-medium text-main-black-2 hover:text-main-black-3"
         >
           {{ nav.name }}
