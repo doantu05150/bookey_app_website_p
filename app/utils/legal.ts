@@ -31,9 +31,10 @@ const privacy: Record<Locale, LegalDocument> = {
         heading: '1. Dữ liệu chúng tôi thu thập',
         items: [
           'Khách đặt lịch: họ tên, số điện thoại, email (nếu bạn nhập), ghi chú, dịch vụ và giờ hẹn, cùng lịch sử thay đổi của lịch hẹn (đặt, đổi giờ, huỷ).',
-          'Chủ cửa hàng: tên đăng nhập, email, số điện thoại, mật khẩu (chỉ lưu dạng đã mã hoá một chiều), thông tin cửa hàng như tên, địa chỉ, liên hệ, giờ mở cửa, dịch vụ và giá.',
+          'Chủ cửa hàng: tên đăng nhập, email, số điện thoại, mật khẩu (chỉ lưu dạng đã mã hoá một chiều), ngôn ngữ nhận email, thông tin cửa hàng như tên, địa chỉ, liên hệ, giờ mở cửa, dịch vụ và giá.',
+          'Email đã gửi: loại email, địa chỉ nhận, giờ gửi và đã gửi được hay chưa. Nội dung email không được lưu lại.',
           'Dữ liệu kỹ thuật: địa chỉ IP dùng để giới hạn số lần gửi yêu cầu, chỉ giữ trong bộ nhớ vài phút; thông tin lỗi (trang bị lỗi, loại trình duyệt) khi ứng dụng gặp sự cố.',
-          'Trên thiết bị của bạn: trình duyệt nhớ họ tên và số điện thoại để lần sau đặt nhanh hơn, nhớ số điện thoại của lịch vừa đặt trong tab đang mở, và một cookie ghi ngôn ngữ bạn chọn. Bạn có thể xoá chúng bằng cách xoá dữ liệu trang web trong trình duyệt.',
+          'Trên thiết bị của bạn: trình duyệt nhớ họ tên, số điện thoại và email để lần sau đặt nhanh hơn, nhớ số điện thoại của lịch vừa đặt trong tab đang mở, và một cookie ghi ngôn ngữ bạn chọn. Trang quản lý của chủ cửa hàng dùng thêm cookie để giữ đăng nhập. Bạn có thể xoá chúng bằng cách xoá dữ liệu trang web trong trình duyệt.',
         ],
         paragraphs: [
           'Bookey không dùng cookie quảng cáo hay công cụ theo dõi của bên thứ ba và không bán dữ liệu cá nhân.',
@@ -44,11 +45,13 @@ const privacy: Record<Locale, LegalDocument> = {
         items: [
           'Tạo, hiển thị, đổi giờ và huỷ lịch hẹn; để cửa hàng biết ai sẽ đến và liên hệ khi cần.',
           'Cho bạn tra cứu lịch hẹn bằng mã lịch hẹn và số điện thoại.',
-          'Chống lạm dụng: giới hạn số lịch sắp tới của mỗi số điện thoại ở một cửa hàng và số yêu cầu gửi từ một địa chỉ IP.',
+          'Gửi email về lịch hẹn, nếu bạn nhập email: xác nhận khi đặt, nhắc trước giờ hẹn 24 giờ và 2 giờ, báo khi lịch đổi giờ hoặc bị huỷ. Chủ cửa hàng nhận email khi có lịch mới, khi khách huỷ hoặc đổi giờ.',
+          'Gửi email về tài khoản: xác nhận email khi đăng ký hoặc đổi email, link đặt lại mật khẩu, và báo khi mật khẩu được đổi.',
+          'Chống lạm dụng: giới hạn số lịch sắp tới của mỗi số điện thoại ở một cửa hàng, số yêu cầu gửi từ một địa chỉ IP, và số email gửi tới một địa chỉ.',
           'Vận hành, sửa lỗi, bảo mật hệ thống và hỗ trợ khi bạn liên hệ.',
         ],
         paragraphs: [
-          'Chúng tôi xử lý dữ liệu khi bạn đặt lịch hoặc đăng ký tài khoản, để thực hiện đúng việc bạn yêu cầu. Bookey chưa gửi email, SMS hay tin nhắn Zalo; khi có tính năng này, chính sách sẽ được cập nhật trước.',
+          'Chúng tôi xử lý dữ liệu khi bạn đặt lịch hoặc đăng ký tài khoản, để thực hiện đúng việc bạn yêu cầu. Email chỉ là thông báo về lịch hẹn và tài khoản, không có quảng cáo. Bookey chưa gửi SMS hay tin nhắn Zalo; khi có, chính sách sẽ được cập nhật trước.',
         ],
       },
       {
@@ -56,6 +59,7 @@ const privacy: Record<Locale, LegalDocument> = {
         items: [
           'Cửa hàng bạn đặt lịch: thấy họ tên, số điện thoại, email, ghi chú và lịch hẹn của bạn tại cửa hàng đó. Cửa hàng khác không thấy.',
           'Nhà cung cấp máy chủ: dữ liệu được lưu trên máy chủ thuê đặt tại Singapore, tức là được chuyển ra ngoài Việt Nam để lưu trữ.',
+          'Nhà cung cấp dịch vụ gửi email: nhận địa chỉ email và nội dung email để chuyển tới hộp thư của người nhận.',
           'Sentry (dịch vụ theo dõi lỗi): nhận thông tin kỹ thuật khi ứng dụng gặp lỗi. Việc gửi nội dung biểu mẫu, cookie và thông tin người dùng sang Sentry đã được tắt.',
           'Cơ quan nhà nước có thẩm quyền, khi pháp luật yêu cầu.',
         ],
@@ -63,7 +67,7 @@ const privacy: Record<Locale, LegalDocument> = {
       {
         heading: '4. Lưu trữ bao lâu',
         paragraphs: [
-          'Lịch hẹn và thông tin khách được giữ trong thời gian cửa hàng còn dùng Bookey, để cửa hàng tra lại lịch sử. Khi chủ cửa hàng yêu cầu xoá cửa hàng, dữ liệu của cửa hàng được xoá khỏi hệ thống. Bản sao lưu được giữ tối đa 14 ngày rồi tự xoá.',
+          'Lịch hẹn và thông tin khách được giữ trong thời gian cửa hàng còn dùng Bookey, để cửa hàng tra lại lịch sử. Khi chủ cửa hàng yêu cầu xoá cửa hàng, dữ liệu của cửa hàng được xoá khỏi hệ thống. Bản sao lưu được giữ tối đa 14 ngày rồi tự xoá. Link trong email xác nhận và đặt lại mật khẩu hết hạn sau 24 giờ và 1 giờ, và chỉ dùng được một lần.',
         ],
       },
       {
@@ -103,9 +107,10 @@ const privacy: Record<Locale, LegalDocument> = {
         heading: '1. Data we collect',
         items: [
           'Customers who book: name, phone number, email (if you enter one), note, service and time, and the history of the booking (made, rescheduled, cancelled).',
-          'Store owners: username, email, phone number, password (stored only as a one-way hash), and store details such as name, address, contacts, opening hours, services and prices.',
+          'Store owners: username, email, phone number, password (stored only as a one-way hash), the language of their emails, and store details such as name, address, contacts, opening hours, services and prices.',
+          'Emails sent: the kind of email, the address, when it was sent and whether it went through. The text of emails is not kept.',
           'Technical data: your IP address, used to limit how many requests can be sent and kept in memory for a few minutes only; error details (the page and browser type) when the app fails.',
-          "On your device: the browser remembers your name and phone number to make the next booking faster, keeps the phone number of the booking you just made in the open tab, and stores a cookie with your language. Clearing the site's data in your browser removes them.",
+          "On your device: the browser remembers your name, phone number and email to make the next booking faster, keeps the phone number of the booking you just made in the open tab, and stores a cookie with your language. The store owners' admin also uses a cookie to keep you signed in. Clearing the site's data in your browser removes them.",
         ],
         paragraphs: [
           'Bookey uses no advertising cookies or third-party tracking, and does not sell personal data.',
@@ -116,11 +121,13 @@ const privacy: Record<Locale, LegalDocument> = {
         items: [
           'To make, show, reschedule and cancel bookings, and let the store know who is coming and contact you when needed.',
           'To let you look up a booking with its code and your phone number.',
-          'To prevent abuse: limits on upcoming bookings per phone number at a store and on requests per IP address.',
+          'To email you about your booking, if you enter an email: a confirmation, reminders 24 hours and 2 hours before, and notice of a new time or a cancellation. Store owners are emailed about new bookings and about customers who cancel or reschedule.',
+          'To email you about your account: confirming your email when you sign up or change it, password reset links, and notice when your password changes.',
+          'To prevent abuse: limits on upcoming bookings per phone number at a store, on requests per IP address, and on emails sent to one address.',
           'To run, fix and secure the service, and to help when you contact us.',
         ],
         paragraphs: [
-          'We process your data because you asked us to make a booking or create an account. Bookey does not send email, SMS or Zalo messages yet; this policy will be updated before it does.',
+          'We process your data because you asked us to make a booking or create an account. Emails are only about your bookings and your account, never advertising. Bookey does not send SMS or Zalo messages yet; this policy will be updated before it does.',
         ],
       },
       {
@@ -128,6 +135,7 @@ const privacy: Record<Locale, LegalDocument> = {
         items: [
           'The store you book with sees your name, phone number, email, note and bookings at that store. Other stores do not.',
           'Our server provider: data is stored on a rented server in Singapore, so it is transferred outside Vietnam for storage.',
+          'Our email delivery provider receives the email address and the email to deliver it.',
           'Sentry, an error-tracking service, receives technical details when the app fails. Sending form contents, cookies and user details to Sentry is turned off.',
           'Public authorities, when the law requires it.',
         ],
@@ -135,7 +143,7 @@ const privacy: Record<Locale, LegalDocument> = {
       {
         heading: '4. How long we keep it',
         paragraphs: [
-          'Bookings and customer details are kept while the store uses Bookey, so the store can look back at its history. When a store owner asks for the store to be deleted, its data is removed. Backups are kept for at most 14 days, then deleted.',
+          'Bookings and customer details are kept while the store uses Bookey, so the store can look back at its history. When a store owner asks for the store to be deleted, its data is removed. Backups are kept for at most 14 days, then deleted. Links in confirmation and password reset emails expire after 24 hours and 1 hour, and work once.',
         ],
       },
       {
