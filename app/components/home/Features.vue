@@ -51,8 +51,8 @@ const features = ref([
     <p
       class="text-center mt-4 mb-8 md:mb-10 text-main-black-5 max-w-2xl mx-auto"
     >
-      Bookeyapp brings booking, staff, customers and reports together, so you
-      spend less time on paperwork and more time on your customers.
+      HENLICH online brings booking, staff, customers and reports together, so
+      you spend less time on paperwork and more time on your customers.
     </p>
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-6">
       <div

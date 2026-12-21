@@ -61,9 +61,9 @@ const contacts = ref([
           <div class="col-span-2">
             <nuxt-link to="/" class="inline-block">
               <img
-                src="/logo/logo-text.png"
-                alt="Bookeyapp"
-                class="h-9 w-auto object-contain invert"
+                src="/logo/logo-full-dark.png"
+                alt="HENLICH online"
+                class="h-10 w-auto object-contain"
               />
             </nuxt-link>
             <p class="mt-4 max-w-sm">
@@ -103,7 +103,7 @@ const contacts = ref([
           class="mt-10 pt-6 border-t border-basic-9 flex flex-col md:flex-row md:items-center md:justify-between gap-4"
         >
           <p class="text-sm">
-            &copy; {{ year }} Bookeyapp. All rights reserved.
+            &copy; {{ year }} HENLICH online. All rights reserved.
           </p>
           <div class="center-x space-x-3">
             <a

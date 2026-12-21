@@ -23,8 +23,8 @@ const privacy: Record<Locale, LegalDocument> = {
     title: 'Chính sách bảo mật',
     updated: 'Cập nhật ngày 20/12/2026',
     intro: [
-      'Bookey là phần mềm giúp cửa hàng (spa, salon, tiệm cắt tóc, tiệm nail, phòng khám…) nhận và quản lý lịch hẹn. Chính sách này cho biết Bookey thu thập dữ liệu cá nhân nào, dùng vào việc gì, chia sẻ với ai và bạn có những quyền gì.',
-      'Khi bạn đặt lịch ở một cửa hàng, cửa hàng đó là bên quyết định việc dùng thông tin lịch hẹn của bạn; Bookey xử lý thông tin này thay cho cửa hàng. Với tài khoản của chủ cửa hàng, Bookey là bên quyết định.',
+      'HENLICH online là phần mềm giúp cửa hàng (spa, salon, tiệm cắt tóc, tiệm nail, phòng khám…) nhận và quản lý lịch hẹn. Chính sách này cho biết HENLICH online thu thập dữ liệu cá nhân nào, dùng vào việc gì, chia sẻ với ai và bạn có những quyền gì.',
+      'Khi bạn đặt lịch ở một cửa hàng, cửa hàng đó là bên quyết định việc dùng thông tin lịch hẹn của bạn; HENLICH online xử lý thông tin này thay cho cửa hàng. Với tài khoản của chủ cửa hàng, HENLICH online là bên quyết định.',
     ],
     sections: [
       {
@@ -37,7 +37,7 @@ const privacy: Record<Locale, LegalDocument> = {
           'Trên thiết bị của bạn: trình duyệt nhớ họ tên, số điện thoại và email để lần sau đặt nhanh hơn, nhớ số điện thoại của lịch vừa đặt trong tab đang mở, và một cookie ghi ngôn ngữ bạn chọn. Trang quản lý của chủ cửa hàng dùng thêm cookie để giữ đăng nhập. Bạn có thể xoá chúng bằng cách xoá dữ liệu trang web trong trình duyệt.',
         ],
         paragraphs: [
-          'Bookey không dùng cookie quảng cáo hay công cụ theo dõi của bên thứ ba và không bán dữ liệu cá nhân.',
+          'HENLICH online không dùng cookie quảng cáo hay công cụ theo dõi của bên thứ ba và không bán dữ liệu cá nhân.',
         ],
       },
       {
@@ -51,7 +51,7 @@ const privacy: Record<Locale, LegalDocument> = {
           'Vận hành, sửa lỗi, bảo mật hệ thống và hỗ trợ khi bạn liên hệ.',
         ],
         paragraphs: [
-          'Chúng tôi xử lý dữ liệu khi bạn đặt lịch hoặc đăng ký tài khoản, để thực hiện đúng việc bạn yêu cầu. Email chỉ là thông báo về lịch hẹn và tài khoản, không có quảng cáo. Bookey chưa gửi SMS hay tin nhắn Zalo; khi có, chính sách sẽ được cập nhật trước.',
+          'Chúng tôi xử lý dữ liệu khi bạn đặt lịch hoặc đăng ký tài khoản, để thực hiện đúng việc bạn yêu cầu. Email chỉ là thông báo về lịch hẹn và tài khoản, không có quảng cáo. HENLICH online chưa gửi SMS hay tin nhắn Zalo; khi có, chính sách sẽ được cập nhật trước.',
         ],
       },
       {
@@ -67,20 +67,20 @@ const privacy: Record<Locale, LegalDocument> = {
       {
         heading: '4. Lưu trữ bao lâu',
         paragraphs: [
-          'Lịch hẹn và thông tin khách được giữ trong thời gian cửa hàng còn dùng Bookey, để cửa hàng tra lại lịch sử. Khi chủ cửa hàng yêu cầu xoá cửa hàng, dữ liệu của cửa hàng được xoá khỏi hệ thống. Bản sao lưu được giữ tối đa 14 ngày rồi tự xoá. Link trong email xác nhận và đặt lại mật khẩu hết hạn sau 24 giờ và 1 giờ, và chỉ dùng được một lần.',
+          'Lịch hẹn và thông tin khách được giữ trong thời gian cửa hàng còn dùng HENLICH online, để cửa hàng tra lại lịch sử. Khi chủ cửa hàng yêu cầu xoá cửa hàng, dữ liệu của cửa hàng được xoá khỏi hệ thống. Bản sao lưu được giữ tối đa 14 ngày rồi tự xoá. Link trong email xác nhận và đặt lại mật khẩu hết hạn sau 24 giờ và 1 giờ, và chỉ dùng được một lần.',
         ],
       },
       {
         heading: '5. Bảo vệ dữ liệu',
         paragraphs: [
-          'Mọi kết nối đều dùng HTTPS. Mật khẩu được mã hoá một chiều. Cơ sở dữ liệu không mở ra Internet, chỉ ứng dụng của Bookey truy cập được. Số điện thoại dùng để tra cứu lịch hẹn không xuất hiện trên đường link.',
+          'Mọi kết nối đều dùng HTTPS. Mật khẩu được mã hoá một chiều. Cơ sở dữ liệu không mở ra Internet, chỉ ứng dụng của HENLICH online truy cập được. Số điện thoại dùng để tra cứu lịch hẹn không xuất hiện trên đường link.',
         ],
       },
       {
         heading: '6. Quyền của bạn',
         paragraphs: [
           'Bạn có quyền được biết, xem, sửa, yêu cầu xoá dữ liệu của mình, rút lại sự đồng ý, phản đối hoặc hạn chế việc xử lý, và khiếu nại theo quy định của pháp luật Việt Nam về bảo vệ dữ liệu cá nhân.',
-          'Với lịch hẹn ở một cửa hàng, bạn có thể liên hệ thẳng cửa hàng đó, hoặc gửi yêu cầu cho Bookey qua {email}. Chúng tôi trả lời trong vòng 72 giờ làm việc và có thể hỏi thêm thông tin để xác nhận bạn là chủ của dữ liệu.',
+          'Với lịch hẹn ở một cửa hàng, bạn có thể liên hệ thẳng cửa hàng đó, hoặc gửi yêu cầu cho HENLICH online qua {email}. Chúng tôi trả lời trong vòng 72 giờ làm việc và có thể hỏi thêm thông tin để xác nhận bạn là chủ của dữ liệu.',
         ],
       },
       {
@@ -99,8 +99,8 @@ const privacy: Record<Locale, LegalDocument> = {
     title: 'Privacy policy',
     updated: 'Last updated 20 December 2026',
     intro: [
-      'Bookey is software that lets businesses such as spas, salons, barbershops, nail studios and clinics take and manage bookings. This policy explains what personal data Bookey collects, what it is used for, who it is shared with and what your rights are.',
-      "When you book with a store, that store decides how your booking details are used, and Bookey processes them on its behalf. For store owners' accounts, Bookey decides.",
+      'HENLICH online is software that lets businesses such as spas, salons, barbershops, nail studios and clinics take and manage bookings. This policy explains what personal data HENLICH online collects, what it is used for, who it is shared with and what your rights are.',
+      "When you book with a store, that store decides how your booking details are used, and HENLICH online processes them on its behalf. For store owners' accounts, HENLICH online decides.",
     ],
     sections: [
       {
@@ -113,7 +113,7 @@ const privacy: Record<Locale, LegalDocument> = {
           "On your device: the browser remembers your name, phone number and email to make the next booking faster, keeps the phone number of the booking you just made in the open tab, and stores a cookie with your language. The store owners' admin also uses a cookie to keep you signed in. Clearing the site's data in your browser removes them.",
         ],
         paragraphs: [
-          'Bookey uses no advertising cookies or third-party tracking, and does not sell personal data.',
+          'HENLICH online uses no advertising cookies or third-party tracking, and does not sell personal data.',
         ],
       },
       {
@@ -127,7 +127,7 @@ const privacy: Record<Locale, LegalDocument> = {
           'To run, fix and secure the service, and to help when you contact us.',
         ],
         paragraphs: [
-          'We process your data because you asked us to make a booking or create an account. Emails are only about your bookings and your account, never advertising. Bookey does not send SMS or Zalo messages yet; this policy will be updated before it does.',
+          'We process your data because you asked us to make a booking or create an account. Emails are only about your bookings and your account, never advertising. HENLICH online does not send SMS or Zalo messages yet; this policy will be updated before it does.',
         ],
       },
       {
@@ -143,20 +143,20 @@ const privacy: Record<Locale, LegalDocument> = {
       {
         heading: '4. How long we keep it',
         paragraphs: [
-          'Bookings and customer details are kept while the store uses Bookey, so the store can look back at its history. When a store owner asks for the store to be deleted, its data is removed. Backups are kept for at most 14 days, then deleted. Links in confirmation and password reset emails expire after 24 hours and 1 hour, and work once.',
+          'Bookings and customer details are kept while the store uses HENLICH online, so the store can look back at its history. When a store owner asks for the store to be deleted, its data is removed. Backups are kept for at most 14 days, then deleted. Links in confirmation and password reset emails expire after 24 hours and 1 hour, and work once.',
         ],
       },
       {
         heading: '5. Security',
         paragraphs: [
-          "Every connection uses HTTPS. Passwords are hashed. The database is not reachable from the Internet, only by Bookey's own apps. The phone number used to look up a booking never appears in a link.",
+          "Every connection uses HTTPS. Passwords are hashed. The database is not reachable from the Internet, only by HENLICH online's own apps. The phone number used to look up a booking never appears in a link.",
         ],
       },
       {
         heading: '6. Your rights',
         paragraphs: [
           'You can ask to be informed about, see, correct and delete your data, withdraw consent, object to or restrict processing, and complain, as Vietnamese personal data protection law provides.',
-          'For a booking at a store, contact the store directly or write to Bookey at {email}. We reply within 72 working hours and may ask for details to confirm the data is yours.',
+          'For a booking at a store, contact the store directly or write to HENLICH online at {email}. We reply within 72 working hours and may ask for details to confirm the data is yours.',
         ],
       },
       {
@@ -178,13 +178,13 @@ const terms: Record<Locale, LegalDocument> = {
     title: 'Điều khoản sử dụng',
     updated: 'Cập nhật ngày 20/12/2026',
     intro: [
-      'Các điều khoản này áp dụng khi bạn dùng Bookey: chủ cửa hàng dùng trang quản lý, khách dùng trang đặt lịch của cửa hàng. Dùng Bookey nghĩa là bạn đồng ý với các điều khoản này và với Chính sách bảo mật.',
+      'Các điều khoản này áp dụng khi bạn dùng HENLICH online: chủ cửa hàng dùng trang quản lý, khách dùng trang đặt lịch của cửa hàng. Dùng HENLICH online nghĩa là bạn đồng ý với các điều khoản này và với Chính sách bảo mật.',
     ],
     sections: [
       {
         heading: '1. Dịch vụ',
         paragraphs: [
-          'Bookey cho cửa hàng một trang đặt lịch riêng và công cụ quản lý lịch hẹn, dịch vụ, giờ mở cửa. Bookey đang trong giai đoạn thử nghiệm (beta): dịch vụ hiện miễn phí, tính năng có thể thay đổi và có thể có lúc gián đoạn. Chúng tôi sao lưu dữ liệu hằng ngày nhưng không cam kết dịch vụ luôn hoạt động liên tục.',
+          'HENLICH online cho cửa hàng một trang đặt lịch riêng và công cụ quản lý lịch hẹn, dịch vụ, giờ mở cửa. HENLICH online đang trong giai đoạn thử nghiệm (beta): dịch vụ hiện miễn phí, tính năng có thể thay đổi và có thể có lúc gián đoạn. Chúng tôi sao lưu dữ liệu hằng ngày nhưng không cam kết dịch vụ luôn hoạt động liên tục.',
         ],
       },
       {
@@ -193,13 +193,13 @@ const terms: Record<Locale, LegalDocument> = {
           'Bạn cung cấp thông tin đúng, giữ bí mật mật khẩu và chịu trách nhiệm về mọi hoạt động trong tài khoản của mình.',
           'Bạn chịu trách nhiệm về dịch vụ, giá, giờ mở cửa đăng trên trang đặt lịch và về việc phục vụ khách đã đặt.',
           'Bạn chỉ dùng thông tin của khách để phục vụ lịch hẹn và liên hệ về lịch hẹn đó, theo đúng pháp luật về bảo vệ dữ liệu cá nhân.',
-          'Dữ liệu cửa hàng thuộc về bạn. Bạn cho phép Bookey lưu trữ và hiển thị thông tin cửa hàng trên trang đặt lịch để cung cấp dịch vụ.',
+          'Dữ liệu cửa hàng thuộc về bạn. Bạn cho phép HENLICH online lưu trữ và hiển thị thông tin cửa hàng trên trang đặt lịch để cung cấp dịch vụ.',
         ],
       },
       {
         heading: '3. Khách đặt lịch',
         items: [
-          'Bạn nhập đúng họ tên và số điện thoại của mình. Việc cung cấp dịch vụ là giữa bạn và cửa hàng; Bookey chỉ là công cụ đặt lịch.',
+          'Bạn nhập đúng họ tên và số điện thoại của mình. Việc cung cấp dịch vụ là giữa bạn và cửa hàng; HENLICH online chỉ là công cụ đặt lịch.',
           'Bạn đổi giờ hoặc huỷ online được trước hạn chót cửa hàng đặt ra; sau hạn đó, vui lòng liên hệ cửa hàng.',
           'Mỗi số điện thoại chỉ có một số lịch sắp tới nhất định tại mỗi cửa hàng.',
         ],
@@ -218,19 +218,19 @@ const terms: Record<Locale, LegalDocument> = {
       {
         heading: '5. Ngừng sử dụng',
         paragraphs: [
-          'Chủ cửa hàng có thể ngừng dùng Bookey bất cứ lúc nào và yêu cầu xoá dữ liệu qua {email}. Nếu Bookey ngừng cung cấp dịch vụ, chúng tôi sẽ báo trước ít nhất 30 ngày để bạn lấy lại dữ liệu.',
+          'Chủ cửa hàng có thể ngừng dùng HENLICH online bất cứ lúc nào và yêu cầu xoá dữ liệu qua {email}. Nếu HENLICH online ngừng cung cấp dịch vụ, chúng tôi sẽ báo trước ít nhất 30 ngày để bạn lấy lại dữ liệu.',
         ],
       },
       {
         heading: '6. Trách nhiệm',
         paragraphs: [
-          'Trong giai đoạn beta, Bookey được cung cấp như hiện có. Trong phạm vi pháp luật cho phép, Bookey không chịu trách nhiệm về tranh chấp giữa cửa hàng và khách, về thiệt hại gián tiếp, hay về việc mất doanh thu do dịch vụ gián đoạn.',
+          'Trong giai đoạn beta, HENLICH online được cung cấp như hiện có. Trong phạm vi pháp luật cho phép, HENLICH online không chịu trách nhiệm về tranh chấp giữa cửa hàng và khách, về thiệt hại gián tiếp, hay về việc mất doanh thu do dịch vụ gián đoạn.',
         ],
       },
       {
         heading: '7. Thay đổi điều khoản',
         paragraphs: [
-          'Khi điều khoản thay đổi, ngày cập nhật ở đầu trang sẽ đổi theo. Thay đổi quan trọng sẽ được báo cho chủ cửa hàng trước khi áp dụng. Tiếp tục dùng Bookey sau đó nghĩa là bạn đồng ý với điều khoản mới.',
+          'Khi điều khoản thay đổi, ngày cập nhật ở đầu trang sẽ đổi theo. Thay đổi quan trọng sẽ được báo cho chủ cửa hàng trước khi áp dụng. Tiếp tục dùng HENLICH online sau đó nghĩa là bạn đồng ý với điều khoản mới.',
         ],
       },
       {
@@ -245,13 +245,13 @@ const terms: Record<Locale, LegalDocument> = {
     title: 'Terms of service',
     updated: 'Last updated 20 December 2026',
     intro: [
-      "These terms apply when you use Bookey: store owners using the admin, and customers using a store's booking page. By using Bookey you agree to these terms and to the Privacy policy.",
+      "These terms apply when you use HENLICH online: store owners using the admin, and customers using a store's booking page. By using HENLICH online you agree to these terms and to the Privacy policy.",
     ],
     sections: [
       {
         heading: '1. The service',
         paragraphs: [
-          'Bookey gives a store its own booking page and tools to manage bookings, services and opening hours. Bookey is in beta: it is free for now, features may change and there may be interruptions. We back up data every day but do not promise the service will always be available.',
+          'HENLICH online gives a store its own booking page and tools to manage bookings, services and opening hours. HENLICH online is in beta: it is free for now, features may change and there may be interruptions. We back up data every day but do not promise the service will always be available.',
         ],
       },
       {
@@ -260,13 +260,13 @@ const terms: Record<Locale, LegalDocument> = {
           'Give accurate details and keep your password secret; you are responsible for everything done with your account.',
           'You are responsible for the services, prices and opening hours on your booking page, and for serving the customers who book.',
           "Use customers' details only to serve and contact them about their booking, as personal data protection law requires.",
-          "Your store's data belongs to you. You let Bookey store it and show your store's details on its booking page to provide the service.",
+          "Your store's data belongs to you. You let HENLICH online store it and show your store's details on its booking page to provide the service.",
         ],
       },
       {
         heading: '3. Customers',
         items: [
-          'Enter your own name and phone number. The service itself is between you and the store; Bookey is only the booking tool.',
+          'Enter your own name and phone number. The service itself is between you and the store; HENLICH online is only the booking tool.',
           'You can reschedule or cancel online until the deadline the store sets; after that, please contact the store.',
           'Each phone number can have a limited number of upcoming bookings at each store.',
         ],
@@ -285,19 +285,19 @@ const terms: Record<Locale, LegalDocument> = {
       {
         heading: '5. Leaving',
         paragraphs: [
-          "Store owners can stop using Bookey at any time and ask for their data to be deleted at {email}. If Bookey shuts down, we will give at least 30 days' notice so you can take your data.",
+          "Store owners can stop using HENLICH online at any time and ask for their data to be deleted at {email}. If HENLICH online shuts down, we will give at least 30 days' notice so you can take your data.",
         ],
       },
       {
         heading: '6. Liability',
         paragraphs: [
-          'During the beta Bookey is provided as is. As far as the law allows, Bookey is not liable for disputes between stores and customers, indirect damage, or lost revenue caused by interruptions.',
+          'During the beta HENLICH online is provided as is. As far as the law allows, HENLICH online is not liable for disputes between stores and customers, indirect damage, or lost revenue caused by interruptions.',
         ],
       },
       {
         heading: '7. Changes',
         paragraphs: [
-          'When these terms change, the date at the top changes too. Store owners are told about important changes before they apply. Using Bookey after that means you accept the new terms.',
+          'When these terms change, the date at the top changes too. Store owners are told about important changes before they apply. Using HENLICH online after that means you accept the new terms.',
         ],
       },
       {

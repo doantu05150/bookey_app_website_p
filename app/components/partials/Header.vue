@@ -14,8 +14,8 @@ const localePath = useLocalePath()
       <nuxt-link to="/">
         <img
           src="/logo/logo-full.png"
-          alt="logo"
-          class="h-9 w-auto object-cover"
+          alt="HENLICH online"
+          class="h-9 w-auto object-contain"
         />
       </nuxt-link>
       <div class="inline-flex items-center justify-end flex-1 gap-6 2xl:gap-8">

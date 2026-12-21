@@ -4,7 +4,7 @@ const testimonials = ref([
     name: 'Ngoc Anh',
     role: 'Owner, Lyla Spa',
     quote:
-      'Before Bookeyapp we wrote every appointment in a notebook. Now the calendar fills itself and our no-shows dropped by half.',
+      'Before HENLICH online we wrote every appointment in a notebook. Now the calendar fills itself and our no-shows dropped by half.',
     rating: 5,
     color: 'bg-main-pink',
   },
@@ -54,7 +54,7 @@ useSwiper(containerRef, {
     <p
       class="text-center mt-4 mb-8 md:mb-10 text-main-black-5 max-w-2xl mx-auto"
     >
-      Spas, salons, barbershops and clinics use Bookeyapp every day to keep
+      Spas, salons, barbershops and clinics use HENLICH online every day to keep
       their calendar full and their customers coming back.
     </p>
     <ClientOnly>

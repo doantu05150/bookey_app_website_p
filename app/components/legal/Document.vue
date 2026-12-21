@@ -10,7 +10,7 @@ const doc = computed(() =>
 useSeoMeta({
   title: () => doc.value.title,
   description: () => doc.value.intro[0],
-  ogTitle: () => `${doc.value.title} · Bookeyapp`,
+  ogTitle: () => `${doc.value.title} · HENLICH online`,
 })
 </script>
 

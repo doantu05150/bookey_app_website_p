@@ -4,7 +4,7 @@ const { t } = useI18n()
 useSeoMeta({
   title: () => t('seo.home.title'),
   description: () => t('seo.home.description'),
-  ogTitle: () => `${t('seo.home.title')} · Bookeyapp`,
+  ogTitle: () => `${t('seo.home.title')} · HENLICH online`,
   ogDescription: () => t('seo.home.description'),
 })
 </script>

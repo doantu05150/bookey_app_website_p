@@ -1,5 +1,5 @@
 <script setup lang="ts">
-const SITE_NAME = 'Bookeyapp'
+const SITE_NAME = 'HENLICH online'
 
 const { t } = useI18n()
 const siteUrl = useSiteUrl()

@@ -4,7 +4,7 @@ const { t } = useI18n()
 useSeoMeta({
   title: () => t('seo.pricing.title'),
   description: () => t('seo.pricing.description'),
-  ogTitle: () => `${t('seo.pricing.title')} · Bookeyapp`,
+  ogTitle: () => `${t('seo.pricing.title')} · HENLICH online`,
   ogDescription: () => t('seo.pricing.description'),
 })
 
@@ -65,8 +65,8 @@ const combos = ref([
       <div>
         <div class="bheading">Pay once, use forever</div>
         <p class="text-main-black-4 pt-6 pb-8">
-          Get started with Bookeyapp - a tool to manage your business and make
-          it more efficient and easier to manage
+          Get started with HENLICH online - a tool to manage your business and
+          make it more efficient and easier to manage
         </p>
       </div>
     </div>

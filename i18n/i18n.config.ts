@@ -6,7 +6,7 @@ export default defineI18nConfig(() => ({
         tagline: 'Booking & management software for spas and salons',
         description:
           'Online booking 24/7, SMS and email reminders, staff, customers and revenue reports for spas, beauty salons, barbershops, nail studios and dental clinics.',
-        image_alt: 'Bookeyapp management dashboard',
+        image_alt: 'HENLICH online management dashboard',
         home: {
           title: 'Online booking & management for spas and salons',
           description:
@@ -48,7 +48,7 @@ export default defineI18nConfig(() => ({
         tagline: 'Phần mềm đặt lịch và quản lý cho spa, salon',
         description:
           'Đặt lịch online 24/7, nhắc lịch qua SMS và email, quản lý nhân viên, khách hàng và doanh thu cho spa, thẩm mỹ viện, tiệm cắt tóc, tiệm nail và nha khoa.',
-        image_alt: 'Bảng điều khiển quản lý Bookeyapp',
+        image_alt: 'Bảng điều khiển quản lý HENLICH online',
         home: {
           title: 'Phần mềm đặt lịch và quản lý cho spa, salon',
           description:
