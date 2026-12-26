@@ -1096,7 +1096,7 @@
     tinyglobby "^0.2.17"
     ufo "^1.6.4"
 
-"@nuxt/kit@4.7.1", "@nuxt/kit@^4.4.5", "@nuxt/kit@^4.5.1", "@nuxt/kit@^4.6.1", "@nuxt/kit@^4.7.0", "@nuxt/kit@^4.7.1":
+"@nuxt/kit@4.7.1", "@nuxt/kit@^4.5.1", "@nuxt/kit@^4.6.1", "@nuxt/kit@^4.7.0", "@nuxt/kit@^4.7.1":
   version "4.7.1"
   resolved "https://registry.yarnpkg.com/@nuxt/kit/-/kit-4.7.1.tgz#be9dde239e9750e8004996817b822a22a1003668"
   integrity sha512-Eiph7XezuOxO9aCPAkD0sSYqgRI66EKWcXXmeDg2+fni5xc5lVK6WMtVo1FbVnvzp60hyTwcYBkahqoecTpy6Q==
@@ -4730,14 +4730,6 @@ nth-check@^2.1.1:
   dependencies:
     boolbase "^1.0.0"
 
-nuxt-swiper@^2.0.2:
-  version "2.0.2"
-  resolved "https://registry.yarnpkg.com/nuxt-swiper/-/nuxt-swiper-2.0.2.tgz#ff37197977257adc48aa10f0a9962ac23bc613ad"
-  integrity sha512-41wThVjrgUDdgIS+L1A0lr0EpLU+5oZ3aoO3N4jOQw7vRKyZre21fh8WKxkwBR7Hd6rhSoVqR80oy5rFMAs89g==
-  dependencies:
-    "@nuxt/kit" "^4.4.5"
-    swiper "^12.1.4"
-
 nuxt@^4.7.1:
   version "4.7.1"
   resolved "https://registry.yarnpkg.com/nuxt/-/nuxt-4.7.1.tgz#3c96b966668847e6c49cb5aae1d729eaadce9f99"
@@ -5691,11 +5683,6 @@ supports-preserve-symlinks-flag@^1.0.0:
   version "1.0.0"
   resolved "https://registry.yarnpkg.com/supports-preserve-symlinks-flag/-/supports-preserve-symlinks-flag-1.0.0.tgz#6eda4bd344a3c94aea376d4cc31bc77311039e09"
   integrity sha512-ot0WnXS9fgdkgIcePe6RHNk1WA8+muPa6cSjeR3V8K27q9BB1rTE3R1p7Hv0z1ZyAc8s6Vvv8DIyWf681MAt0w==
-
-swiper@^12.1.4:
-  version "12.2.0"
-  resolved "https://registry.yarnpkg.com/swiper/-/swiper-12.2.0.tgz#f6daa886465abd1bbc42be2f2ce1827cd03c91ea"
-  integrity sha512-K8uXsBZU6ME97Ia3xbBge8IRCnR1lOmIILzvY/jGVic7dSTQ530s3uO8RvXbPUtkkXLWIwmZLRPbtDxRWVAFdg==
 
 synckit@^0.12.3:
   version "0.12.3"

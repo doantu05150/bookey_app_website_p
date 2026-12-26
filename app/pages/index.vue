@@ -17,8 +17,7 @@ useSeoMeta({
       <HomeFeatures class="container" />
       <HomeHowItWorks />
       <HomeWhyChooseUs />
-      <HomeTestimonials class="container" />
-      <HomeTrial class="container" />
+      <div class="container"><HomeTrial /></div>
     </div>
   </div>
 </template>

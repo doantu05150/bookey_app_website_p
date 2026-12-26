@@ -1,41 +1,36 @@
 <script setup lang="ts">
-const services = ref([
-  // { name: 'Spa', key: 'spa', image: 'spa.png' },
-  { name: 'Spa, Beauty Salon', key: 'beauty_salon', image: 'beauty_salon.png' },
-  { name: 'Barbershop', key: 'barbershop', image: 'barbershop.png' },
-  { name: 'Hair Salon', key: 'hair_salon', image: 'hair_salon.png' },
-  { name: 'Nail Salon', key: 'nail_salon', image: 'nail_salon.png' },
-  {
-    name: 'Massage Services',
-    key: 'massage_services',
-    image: 'massage_services.png',
-  },
-  { name: 'Dental Clinic', key: 'dental_clinic', image: 'dental_clinic.png' },
-])
+const { t } = useI18n()
+const services = [
+  'beauty_salon',
+  'barbershop',
+  'hair_salon',
+  'nail_salon',
+  'massage_services',
+  'dental_clinic',
+]
 </script>
 
 <template>
   <section>
-    <h1 class="bheading text-center">Serve your business</h1>
+    <h2 class="bheading text-center">{{ t('industries.title') }}</h2>
     <p class="text-center mt-4 mb-8 md:mb-10 text-main-black-5">
-      We are a professional team specializing in providing services, website
-      management and scheduling services for spa, beauty, dental, barbershop...
+      {{ t('industries.text') }}
     </p>
     <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
       <div
         v-for="service in services"
-        :key="service.key"
+        :key="service"
         class="rounded-xl p-4 relative pb-[100%] bg-main-orange overflow-hidden aaa"
       >
         <img
-          :src="`/images/services/${service.image}`"
-          alt="img"
+          :src="`/images/services/${service}.png`"
+          :alt="t(`industries.${service}`)"
           class="absolute inset-0 w-full h-full object-cover"
         />
         <div
           class="absolute bottom-0 left-0 w-full pb-6 px-3 text-center text-white z-[1] font-bold text-xl"
         >
-          {{ service.name }}
+          {{ t(`industries.${service}`) }}
         </div>
       </div>
     </div>

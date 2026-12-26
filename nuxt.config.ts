@@ -4,7 +4,7 @@ import tailwindcss from '@tailwindcss/vite'
 export default defineNuxtConfig({
   compatibilityDate: '2026-12-19',
   devtools: { enabled: true },
-  modules: ['@nuxt/eslint', '@nuxt/icon', '@nuxtjs/i18n', 'nuxt-swiper'],
+  modules: ['@nuxt/eslint', '@nuxt/icon', '@nuxtjs/i18n'],
   css: ['~/assets/css/main.css'],
   runtimeConfig: {
     public: {

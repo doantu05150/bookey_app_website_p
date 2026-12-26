@@ -1,42 +1,33 @@
+<script setup lang="ts">
+const { t } = useI18n()
+const { adminUrl } = useRuntimeConfig().public
+</script>
+
 <template>
-  <section class="flex flex-col-reverse lg:flex-row gap-4 lg:gap-6">
-    <!-- <div class="card-wrapper min-h-[380px] w-full lg:w-1/2">
-      <div class="p-4 md:p-6 xl:p-8 absolute inset-0 w-full h-full">
-        <div class="flex flex-col justify-between h-full">
-          <p class="bheading">
-            Make your business
-            <span class="font-bold italic xl:text-6xl"> more efficient </span>
-            and
-            <span class="font-bold italic xl:text-6xl">easier to manage</span>
-          </p>
-          <div class="">
-            <div class="grid grid-cols-2 gap-4 self-end">
-              <div class="flex items-center space-x-4">
-                <span
-                  class="text-4xl xl:text-6xl text-main-blue-1 font-semibold"
-                >
-                  33
-                </span>
-                <span class="text-lg xl:text-2xl font-medium">
-                  Trusted <br />
-                  Clients
-                </span>
-              </div>
-              <div class="flex items-center space-x-4">
-                <span
-                  class="text-4xl xl:text-6xl text-main-blue-1 font-semibold"
-                >
-                  300%
-                </span>
-                <span class="text-lg xl:text-2xl font-medium"> Revenue </span>
-              </div>
-            </div>
-          </div>
-        </div>
+  <section>
+    <div
+      class="card-wrapper shadow-main grid grid-cols-1 lg:grid-cols-2 gap-8 px-6 pt-10 md:px-10 lg:pt-0 xl:px-16"
+    >
+      <div class="flex flex-col items-start justify-center lg:py-16">
+        <h1 class="bheading">{{ t('hero.title') }}</h1>
+        <p class="mt-5 mb-8 text-lg text-main-black-5 max-w-xl">
+          {{ t('hero.text') }}
+        </p>
+        <ElButton :href="`${adminUrl}/sign-up`">
+          {{ t('button.try_free') }}
+        </ElButton>
+        <p class="mt-4 text-sm text-main-black-5">{{ t('hero.note') }}</p>
       </div>
-    </div> -->
-    <div class="card-wrapper shadow-main min-h-[380px] max-h-[60vh] w-full">
-      <HomeSlider />
+      <!-- The real booking page of a sample store, cut off at the bottom. -->
+      <div class="flex justify-center lg:pt-12 h-[420px] lg:h-[520px]">
+        <img
+          src="/images/home/booking-page.png"
+          :alt="t('seo.image_alt')"
+          width="390"
+          height="800"
+          class="w-[300px] h-auto self-start rounded-t-[36px] border-8 border-b-0 border-main-black-3"
+        />
+      </div>
     </div>
   </section>
 </template>
