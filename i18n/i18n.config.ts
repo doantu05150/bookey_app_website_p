@@ -71,13 +71,21 @@ export default defineI18nConfig(() => ({
           name: 'Changes without calls',
           text: 'Customers move or cancel a booking themselves with their booking code and phone number.',
         },
+        staff: {
+          name: 'A calendar for everyone',
+          text: 'Several customers at the same time, one per staff member. Each has their own services, shifts and days off.',
+        },
+        choose: {
+          name: 'Customers pick who does it',
+          text: 'They choose a staff member, or anyone who is free. Bookings for anyone go to whoever has the fewest that day.',
+        },
+        roles: {
+          name: 'Accounts for your staff',
+          text: 'Staff sign in on their phone and see only their own bookings. Managers see them all.',
+        },
       },
       soon: {
         title: 'Coming soon',
-        staff: {
-          name: 'Staff and shifts',
-          text: 'Several bookings at the same time, one per staff member. For now a store takes one booking at a time.',
-        },
         customers: {
           name: 'Customer profiles',
           text: 'Past visits and notes for every customer.',
@@ -132,6 +140,7 @@ export default defineI18nConfig(() => ({
         price: '$0',
         page: 'Your own booking page',
         calendar: 'Booking calendar and store settings',
+        staff: 'Up to 5 people, you included',
         email: 'Email confirmations and reminders',
         card: 'No card needed',
       },
@@ -215,13 +224,21 @@ export default defineI18nConfig(() => ({
           name: 'Đổi lịch không cần gọi',
           text: 'Khách tự đổi giờ hoặc huỷ bằng mã lịch hẹn và số điện thoại.',
         },
+        staff: {
+          name: 'Lịch riêng từng nhân viên',
+          text: 'Nhận nhiều khách cùng giờ, mỗi nhân viên một khách. Mỗi người có dịch vụ, ca làm và ngày nghỉ riêng.',
+        },
+        choose: {
+          name: 'Khách chọn người làm',
+          text: 'Khách chọn đích danh hoặc ai rảnh cũng được. Khi đó lịch được giao cho người có ít lịch nhất trong ngày.',
+        },
+        roles: {
+          name: 'Tài khoản cho nhân viên',
+          text: 'Nhân viên đăng nhập trên điện thoại và chỉ thấy lịch của mình. Quản lý thấy lịch của cả tiệm.',
+        },
       },
       soon: {
         title: 'Sắp ra mắt',
-        staff: {
-          name: 'Nhân viên và ca làm',
-          text: 'Nhận nhiều lịch cùng giờ, mỗi nhân viên một lịch. Hiện mỗi cửa hàng nhận một lịch mỗi khung giờ.',
-        },
         customers: {
           name: 'Hồ sơ khách hàng',
           text: 'Lịch sử đến tiệm và ghi chú của từng khách.',
@@ -276,6 +293,7 @@ export default defineI18nConfig(() => ({
         price: '0 ₫',
         page: 'Trang đặt lịch riêng',
         calendar: 'Quản lý lịch hẹn và cài đặt cửa hàng',
+        staff: 'Tối đa 5 người, gồm cả chủ tiệm',
         email: 'Email xác nhận và nhắc lịch',
         card: 'Không cần thẻ thanh toán',
       },

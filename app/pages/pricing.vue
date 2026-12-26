@@ -9,7 +9,7 @@ useSeoMeta({
   ogDescription: () => t('seo.pricing.description'),
 })
 
-const included = ['page', 'calendar', 'email', 'card']
+const included = ['page', 'calendar', 'staff', 'email', 'card']
 </script>
 
 <template>

@@ -24,10 +24,24 @@ const features = [
     icon: 'material-symbols:event-repeat-outline-rounded',
     color: 'text-main-indigo',
   },
+  {
+    key: 'staff',
+    icon: 'material-symbols:groups-outline-rounded',
+    color: 'text-main-red',
+  },
+  {
+    key: 'choose',
+    icon: 'material-symbols:person-check-outline-rounded',
+    color: 'text-main-blue-1',
+  },
+  {
+    key: 'roles',
+    icon: 'material-symbols:badge-outline-rounded',
+    color: 'text-main-orange',
+  },
 ]
 // Not built yet. Move one up once it is in the product.
 const soon = [
-  { key: 'staff', icon: 'material-symbols:groups-outline-rounded' },
   { key: 'customers', icon: 'material-symbols:contacts-outline-rounded' },
   { key: 'reports', icon: 'material-symbols:bar-chart-4-bars-rounded' },
 ]
@@ -60,7 +74,7 @@ const soon = [
     </div>
 
     <h3 class="mt-10 mb-5 text-2xl font-bold">{{ t('soon.title') }}</h3>
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 lg:gap-6">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 lg:gap-6">
       <div
         v-for="item in soon"
         :key="item.key"
